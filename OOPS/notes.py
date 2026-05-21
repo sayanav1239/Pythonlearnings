@@ -59,13 +59,13 @@ Add a method show_company() that prints:
 "Company Name: TechSoft"
 Create an object and call the method."""
 
-class Employee:
-    def show_company(self):
-        print("Company name: TechSoft")
+# class Employee:
+#     def show_company(self):
+#         print("Company name: TechSoft")
 
-employee1 = Employee()
+# employee1 = Employee()
 
-employee1.show_company()
+# employee1.show_company()
 
 
 
@@ -283,11 +283,4 @@ Create a class named Mall.
 Add class attribute mall_name = "Lulu Mall"
 Create objects.
 Update and delete the class attribute.
-Display outputs before and after each operation."""
-
-
-
-
-
-
-
+Display outputs before and after each opp"""
